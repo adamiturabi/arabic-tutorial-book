@@ -2,14 +2,15 @@ project:
   output-dir: docs
 
 book:
+  title: "Learn Classical Arabic :: A Second Course Standard Classical Arabic Grammar"
   #subtitle: "An online book for learning Arabic"
   #appendices:
   #  - content/hamzah_rules.qmd
   #  - content/gloss_terms.qmd
   #  - content/usage_and_style.qmd
   #  - content/chapter_notes.qmd
-  description: |
-    An online textbook for learning Arabic
+  #description: |
+  #  An online textbook for learning Arabic
   site-url: https://adamiturabi.github.io/arabic-tutorial-book
   repo-url: https://github.com/adamiturabi/arabic-tutorial-book
   repo-branch: master
@@ -21,8 +22,18 @@ book:
   navbar:
     search: true
     right:
-      - text: Home
-        href: https://adamiturabi.github.io
+    - href: ..
+      text: Home
+    - text: Books
+      menu:
+      - href: ../arabic-first-course-book/index.html
+        text: A First Course in Standard Classical Arabic Grammar
+      - href: ../arabic-tutorial-book/index.html
+        text: A Second Course in Standard Classical Arabic Grammar
+      - href: ../howell-navigator/index.html
+        text: Howell's A Grammar of Classical Arabic
+    - href: ../about.html
+      text: About
 
 format:
   html:
