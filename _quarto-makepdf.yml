@@ -1,7 +1,8 @@
 project:
   output-dir: pdf_out_dir
 
-#book:
+book:
+  title: "A Second Course Standard Classical Arabic Grammar"
 #  appendices:
 #    - content/hamzah_rules.qmd
 #    - content/gloss_terms.qmd
@@ -25,19 +26,24 @@ format:
     # inner margin should be 1/2 of outer margin + binding offset = 1.0625/2 + 0.2 = 0.73125
     # So paper width = inner + textwidth + outer = 0.73125 + 4.3125 + 1.0625 = 6.10625in.
     # Selecting 6.14in x 9.21in as closest industry size
-    #geometry:
+    geometry:
     #  # A4 2 pages per sheet draft
-    #  #- paper=a5paper               # a5: 148.5 by 210mm
-    #  - paperwidth=6.14in
-    #  - paperheight=9.21in
-    #  - inner=0.73125in
-    #  - outer=1.0625in
-    #  - top=0.84375in
-    #  - bottom=1.0625in
+      #- paper=a4paper               # a5: 148.5 by 210mm
+      #- layoutwidth=6.69in
+      #- layoutheight=9.61in
+      #- layoutvoffset=1.25in
+      #- layouthoffset=1in
+      #- showcrop
+      - paperwidth=6.69in
+      - paperheight=9.61in
+      - inner=0.6875in
+      - outer=1.125in
+      - top=0.875in
+      - bottom=0.875in
     #  #- bindingoffset=6mm
     #  #- textwidth=114.8mm           # = (170 - 6)*0.7
     #  #- textheight=170.8mm          # = 244 * 0.7
-    #  - twoside
+      - twoside
     number-sections: true
     colorlinks: false
     mainfont: "Charis"
@@ -50,8 +56,9 @@ format:
       - BoldFont="Charis SemiBold"
     monofont: "DejaVu Sans Mono"
     monofontoptions: "Scale=0.7"
-    fontsize: 9pt
+    fontsize: 10pt
     indent: true # indent first line of paragraph. Also seems to disable extra paragraph vertical spacing.
+    linestretch: 1.16 # line spacing
     #pdf-engine: xelatex
     include-in-header:
       - file: srctex/include_in_header.tex

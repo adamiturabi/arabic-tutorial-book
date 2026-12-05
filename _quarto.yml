@@ -15,7 +15,6 @@ profile:
   default: makehtml
 
 book:
-  title: "A Grammar of Standard Classical Arabic"
   author: "The Authors"
   date: now
   chapters:
@@ -95,7 +94,7 @@ book:
 
 #keep-md: true
 filters:
-  - arabic-support
+  - adamiturabi/arabic-support
   - adamiturabi/tikz
   #- filters/autoref-link.lua
   #- filters/lingex.lua
